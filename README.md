@@ -7,7 +7,7 @@ open issues from a given repository.
 
 1. Clone the repo:
    ```bash
-   git clone https://github.com/<your-username>/github-issues-fetcher
+   git clone https://github.com/guy-davidi/github-issues-fetcher
    cd github-issues-fetcher
    ```
 
